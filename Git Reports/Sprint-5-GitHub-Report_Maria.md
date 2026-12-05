@@ -58,14 +58,12 @@
 
 **Individual Contribution:** Connected Home dashboard statistics and weekly progress indicators to actual user data. Fixed navigation issues, improved form validation and error handling, added loading and empty states, and removed nonfunctional placeholder controls.
 
-## Additional PR Review Activity
-
 ### PR 6
 
 **Title:** Add files via upload  
 **PR Link:** [https://github.com/Resmeralda/bbj-ios-mobile/pull/21](https://github.com/Resmeralda/bbj-ios-mobile/pull/21)  
 **Author:** Nick  
-**Reviewers:** Maria (Review submitted)  
+**Reviewers:** Maria
 **Merge Date:** December 4, 2026  
 **Merged By:** Maria  
 
@@ -88,4 +86,4 @@ During Sprint 5, my work focused on completing application functionality, improv
 - **BJJ-113:** Implemented persistent user profile data, synchronized weekly training goals, and ensured account-specific data storage.
 - **BJJ-114:** Replaced placeholder data with actual user records, completed Recovery and Nutrition functionality, and connected Home dashboard statistics and progress indicators to stored user data.
 
-All five of my authored pull requests received formal approval from Nick before being merged and passed the SonarQube Quality Gate. I also reviewed and merged PR #21, documenting that it introduced no additional file changes.
+All five of my authored pull requests received formal approval from Nick before being merged and passed the SonarQube Quality Gate.
